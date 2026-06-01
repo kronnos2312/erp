@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "PowerShell(nmap *)",
+      "PowerShell(docker exec postgres_container *)",
+      "PowerShell(winget install *)",
+      "PowerShell(pip show *)",
+      "PowerShell(pip install *)"
+    ]
+  }
+}
